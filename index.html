@@ -234,7 +234,7 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition-duration: 0.01ms !important; }
     }
-  </style>
+      main { width: min(100%, 1280px); }      .card {       aspect-ratio: 16 / 9;       min-height: 0;       padding: clamp(20px, 3vw, 40px);       display: grid;       grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);       grid-template-rows: auto auto 1fr;       align-content: space-between;       gap: 16px 24px;     }      .hero { grid-column: 1; grid-row: 1; }     .details { grid-column: 1; grid-row: 2; }     .gallery {       grid-column: 2;       grid-row: 1 / 4;       align-self: center;       margin-top: 0;     }     .photo img { aspect-ratio: 1; }     nav { grid-column: 1; grid-row: 3; margin-top: 0; }     h1 { font-size: clamp(2rem, 4vw, 3.8rem); }     .intro { margin: 14px 0 0; }     .detail-card { min-height: 90px; padding: 14px; }     .portrait { width: clamp(86px, 12vw, 126px); }      @media (max-width: 900px) {       main { width: min(100%, 720px); }       .card {         aspect-ratio: auto;         grid-template-columns: 1fr;         grid-template-rows: auto;         gap: 22px;         padding: clamp(24px, 6vw, 52px);       }       .hero, .details, .gallery, nav {         grid-column: auto;         grid-row: auto;       }       .gallery { align-self: auto; }       .photo img { aspect-ratio: 4 / 5; }     }   </style>
 </head>
 <body>
   <main>
