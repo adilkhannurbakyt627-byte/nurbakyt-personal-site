@@ -141,6 +141,46 @@
 
     .detail-card strong { font-size: 1.05rem; }
 
+    .gallery {
+      position: relative;
+      z-index: 1;
+      margin-top: 30px;
+    }
+
+    .gallery h2 {
+      margin: 0 0 12px;
+      color: var(--text);
+      font-size: 1rem;
+    }
+
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .photo {
+      overflow: hidden;
+      margin: 0;
+      border: 1px solid rgba(205, 230, 238, 0.16);
+      border-radius: 18px;
+      background: rgba(8, 19, 30, 0.6);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .photo img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      display: block;
+      object-fit: cover;
+    }
+
+    .photo figcaption {
+      padding: 9px 12px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+
     nav {
       position: relative;
       z-index: 1;
@@ -187,6 +227,10 @@
       .portrait { width: 76px; }
     }
 
+    @media (max-width: 380px) {
+      .photo-grid { grid-template-columns: 1fr; }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition-duration: 0.01ms !important; }
     }
@@ -220,6 +264,28 @@
         <div class="detail-card">
           <span class="detail-label">School</span>
           <strong>Kokshetau BIL · Grade 10</strong>
+        </div>
+      </section>
+
+      <section class="gallery" aria-labelledby="gallery-title">
+        <h2 id="gallery-title">A few photos of me</h2>
+        <div class="photo-grid">
+          <figure class="photo">
+            <img src="nurbakyt-portrait-1.png" alt="Nurbakyt wearing a maroon T-shirt" loading="lazy">
+            <figcaption>Photo 1</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="nurbakyt-portrait-2.png" alt="Nurbakyt in a grey polo shirt" loading="lazy">
+            <figcaption>Photo 2</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="nurbakyt-portrait-3.png" alt="Nurbakyt smiling for a selfie" loading="lazy">
+            <figcaption>Photo 3</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="nurbakyt-portrait-4.png" alt="Nurbakyt wearing a school jacket" loading="lazy">
+            <figcaption>Photo 4</figcaption>
+          </figure>
         </div>
       </section>
 
