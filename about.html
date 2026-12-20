@@ -178,7 +178,7 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition-duration: 0.01ms !important; }
     }
-  </style>
+  main { width: min(100%, 1280px); } .card { aspect-ratio: 16 / 9; min-height: 0; padding: clamp(20px, 3vw, 40px); display: grid; grid-template-rows: auto 1fr auto; align-content: space-between; gap: 20px; } h1 { font-size: clamp(2rem, 4vw, 3.8rem); } .intro { margin: 12px 0 0; } .highlights { grid-template-columns: repeat(4, minmax(0, 1fr)); } .highlight { min-height: 90px; padding: 14px; } nav { margin-top: 0; } @media (max-width: 900px) { main { width: min(100%, 720px); } .card { aspect-ratio: auto; grid-template-rows: auto; gap: 22px; padding: clamp(24px, 6vw, 52px); } .highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); } } @media (max-width: 560px) { .highlights { grid-template-columns: 1fr; } .highlight { min-height: auto; } } </style>
 </head>
 <body>
   <main>
@@ -250,7 +250,7 @@
 
       <nav aria-label="Main navigation">
         <a href="index.html">← &nbsp; 01 Home</a>
-        <a href="about.html" aria-current="page">02 &nbsp; A few things about me</a>
+        <a href="about.html" aria-current="page">02 &nbsp; A few things about me</a> <a href="thank-you.html">03 &nbsp; Thank you</a>
       </nav>
     </article>
     <footer>Thanks for visiting my page.</footer>
